@@ -3,6 +3,9 @@
     "version": "1.0.0",
     "description": "",
     "main": "index.js",
+    "bin": {
+        "vmm": "./dist/cli/index.js"
+    },
     "scripts": {
         "build": "tsc",
         "dev": "tsx src/cli/index.ts",
@@ -16,6 +19,8 @@
     "license": "ISC",
     "type": "commonjs",
     "devDependencies": {
+        "@types/adm-zip": "^0.5.7",
+        "@types/fs-extra": "^11.0.4",
         "@types/jest": "^30.0.0",
         "@types/node": "^24.10.1",
         "@typescript-eslint/eslint-plugin": "^8.47.0",
@@ -27,5 +32,13 @@
         "ts-node": "^10.9.2",
         "tsx": "^4.20.6",
         "typescript": "^5.9.3"
+    },
+    "dependencies": {
+        "adm-zip": "^0.5.16",
+        "axios": "^1.13.2",
+        "commander": "^14.0.2",
+        "figlet": "^1.9.4",
+        "fs-extra": "^11.3.2",
+        "node-stream-zip": "^1.15.0"
     }
 }
